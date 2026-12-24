@@ -1,0 +1,27 @@
+### Gourav Sathegala Somanna
+
+AI engineer working on LLM agents, retrieval-augmented generation and computer vision, on a solid base of cloud data engineering. MSc Applied Data Science and AI at SRH University Heidelberg (3rd semester), based in Mannheim.
+
+**Open to a Werkstudent role, an internship or a master's thesis in AI, data science or data engineering.**
+
+[Portfolio](https://12gouravss.github.io) · [LinkedIn](https://www.linkedin.com/in/gourav-ss-067078202) · [Hugging Face](https://huggingface.co/Gouravss) · [Email](mailto:gouravgoutham23@gmail.com)
+
+---
+
+#### Projects
+
+| Project | What it does | Result |
+|---|---|---|
+| [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Batch and streaming data platform: PySpark, Pub/Sub, Cloud Run, BigQuery star schema, live dashboard | 90% of failures found in 10% of cycles; −93% data scanned per query |
+| [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | −85% actions and −46% time per object in a user study |
+| [**Land cover from Sentinel-1 radar**](https://github.com/12gouravss/lulc-sentinel1) · [model](https://huggingface.co/Gouravss/lulc-sentinel1) | U-Net and LSTM that map land cover from radar alone, through clouds and at night | 0.850 accuracy on unseen regions |
+| [**BMW strategic intelligence agent**](https://github.com/12gouravss/bmw-strategic-intelligence) · [live](https://gouravss-bmw-strategic-intelligence.hf.space/) | Agentic RAG on local open-source LLMs with hybrid retrieval and self-critique | CEO briefing with sourced recommendations from 1,826 articles |
+| [**Responsible security testing agent**](https://github.com/12gouravss/responsible-offensive-testing-agent) | Autonomous, sandbox-only vulnerability tester with an explainable classifier | ~99% attack detection; 100% test coverage of the core |
+
+#### Tools I have used in these projects
+
+**AI and ML:** PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, Ollama, Qwen, bge-m3, LanceDB  
+**Data and cloud:** SQL, PySpark, BigQuery, Pub/Sub, Cloud Run, Dataproc, Cloud Scheduler, Kafka, Databricks, Google Earth Engine  
+**Apps and delivery:** FastAPI, Flask, React + TypeScript, PostgreSQL, Streamlit, Gradio, Docker, GitHub Actions, pytest
+
+**Languages:** English (fluent), German (A2, learning)
