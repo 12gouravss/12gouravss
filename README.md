@@ -4,7 +4,7 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 **Open to a Werkstudent role, an internship or a master's thesis in AI, data science or data engineering.**
 
-[Portfolio](https://12gouravss.github.io) · [LinkedIn](https://www.linkedin.com/in/gourav-ss-067078202) · [Hugging Face](https://huggingface.co/Gouravss) · [Email](mailto:gouravgoutham23@gmail.com)
+[Portfolio](https://12gouravss.github.io) · [LinkedIn](https://www.linkedin.com/in/gourav-sathegala-somanna) · [Hugging Face](https://huggingface.co/Gouravss) · [Email](mailto:gouravgoutham23@gmail.com)
 
 ---
 
