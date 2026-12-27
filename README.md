@@ -12,6 +12,7 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 | Project | What it does | Result |
 |---|---|---|
+| [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Safe approvals for AI agents: checks the action and whether the human reviewer is still paying attention | Works with n8n and MCP; EEG tiredness model at 76% on unseen people |
 | [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Batch and streaming data platform: PySpark, Pub/Sub, Cloud Run, BigQuery star schema, live dashboard | 90% of failures found in 10% of cycles; −93% data scanned per query |
 | [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | −85% actions and −46% time per object in a user study |
 | [**Land cover from Sentinel-1 radar**](https://github.com/12gouravss/lulc-sentinel1) · [model](https://huggingface.co/Gouravss/lulc-sentinel1) | U-Net and LSTM that map land cover from radar alone, through clouds and at night | 0.850 accuracy on unseen regions |
@@ -20,8 +21,8 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 #### Tools I have used in these projects
 
-**AI and ML:** PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, Ollama, Qwen, bge-m3, LanceDB  
+**AI and ML:** LangGraph, MCP, PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, Ollama, Qwen, bge-m3, LanceDB  
 **Data and cloud:** SQL, PySpark, BigQuery, Pub/Sub, Cloud Run, Dataproc, Cloud Scheduler, Kafka, Databricks, Google Earth Engine  
-**Apps and delivery:** FastAPI, Flask, React + TypeScript, PostgreSQL, Streamlit, Gradio, Docker, GitHub Actions, pytest
+**Apps and delivery:** FastAPI, n8n, Flask, React + TypeScript, PostgreSQL, Streamlit, Gradio, Docker, GitHub Actions, pytest
 
 **Languages:** English (fluent), German (A2, learning)
