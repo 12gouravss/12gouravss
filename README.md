@@ -12,7 +12,7 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 | Project | What it does | Result |
 |---|---|---|
-| [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Safe approvals for AI agents: checks the action and whether the human reviewer is still paying attention | Works with n8n and MCP; EEG tiredness model at 76% on unseen people |
+| [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Safe approvals for AI agents: checks the action and whether the human reviewer is still paying attention | Use it from Python, n8n or MCP with your own rules; EEG tiredness model at 79% on unseen people |
 | [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Batch and streaming data platform: PySpark, Pub/Sub, Cloud Run, BigQuery star schema, live dashboard | 90% of failures found in 10% of cycles; −93% data scanned per query |
 | [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | −85% actions and −46% time per object in a user study |
 | [**Land cover from Sentinel-1 radar**](https://github.com/12gouravss/lulc-sentinel1) · [model](https://huggingface.co/Gouravss/lulc-sentinel1) | U-Net and LSTM that map land cover from radar alone, through clouds and at night | 0.850 accuracy on unseen regions |
