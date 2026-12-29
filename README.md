@@ -32,7 +32,7 @@ Python, CatBoost, LightGBM, SHAP
 - With SHAP I showed which factors were behind each prediction
 
 **AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
-- I finished seven 30-day tracks with certificates: Python, data analytics, machine learning, deep learning, artificial intelligence, generative AI and brain-computer interfaces
+- I finished 30-day tracks with certificates in Python, data analytics, machine learning, deep learning, artificial intelligence and generative AI, and a masterclass on brain-computer interfaces
 - I used what I learned in my own project, [VierAugen](https://github.com/12gouravss/vieraugen)
 
 #### Tools I have used in these projects
