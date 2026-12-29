@@ -13,6 +13,7 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 | Project | What it does | Result |
 |---|---|---|
 | [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Safe approvals for AI agents: checks the action and whether the human reviewer is still paying attention | Finds e-invoices where the PDF and the hidden data differ (189 of 189 manipulated samples); EEG tiredness model at 79% on unseen people, after a first test with only four people gave 76% |
+| [**Retention planner**](https://github.com/12gouravss/retention-planner) · [live](https://gourav-retention-planner.streamlit.app/) | Finds out who may leave, who is worth an offer and whose decision an offer can change. A person approves each offer | On a real email test, uplift brought 7.3 extra visits per 100 emails, choosing by risk 4.5. A safe test check cuts false alarms from 32% to 2% |
 | [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Batch and streaming data platform: PySpark, Pub/Sub, Cloud Run, BigQuery star schema, live dashboard | 90% of failures found in 10% of cycles; live and batch data share one table without overwriting each other |
 | [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | In my own timed study on 63 images: actions per object from 30.3 to 4.7, time from 81 to 44 seconds. Missed objects rose from 4 to 12, so I added a check for them |
 | [**Land cover from Sentinel-1 radar**](https://github.com/12gouravss/lulc-sentinel1) · [model](https://huggingface.co/Gouravss/lulc-sentinel1) | U-Net and LSTM that map land cover from radar alone, through clouds and at night | Accuracy on unseen regions from 0.818 with one month of images to 0.850 with a full year |
@@ -21,7 +22,7 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 #### Tools I have used in these projects
 
-**AI and ML:** LangGraph, MCP, PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, Ollama, Qwen, bge-m3, LanceDB  
+**AI and ML:** LangGraph, MCP, PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, LightGBM, Optuna, uplift modelling, MLflow, Ollama, Qwen, bge-m3, LanceDB  
 **Data and cloud:** SQL, PySpark, BigQuery, Pub/Sub, Cloud Run, Dataproc, Cloud Scheduler, Kafka, Databricks, Google Earth Engine  
 **Apps and delivery:** FastAPI, n8n, Flask, React + TypeScript, PostgreSQL, Streamlit, Gradio, Docker, GitHub Actions, pytest
 
