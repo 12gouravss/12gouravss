@@ -21,6 +21,19 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 | [**BMW strategic intelligence agent**](https://github.com/12gouravss/bmw-strategic-intelligence) · [live](https://gouravss-bmw-strategic-intelligence.hf.space/) | Agentic RAG on local open-source LLMs with hybrid retrieval and self-critique | CEO briefing with sourced recommendations from 1,826 collected articles (the live demo shows a smaller saved set) |
 | [**Responsible security testing agent**](https://github.com/12gouravss/responsible-offensive-testing-agent) | Autonomous, sandbox-only vulnerability tester with an explainable classifier | ~99% attack detection; 100% test coverage of the core |
 
+#### Experience
+
+**Machine Learning Intern, Anurva Advanced Techserve Pvt. Ltd., Mysore, India** · Feb 2024 – May 2024  
+Python, CatBoost, LightGBM, SHAP
+- Worked on customer churn: which customers are likely to leave, and why
+- Trained and compared CatBoost and LightGBM on imbalanced, confidential company data. I judged them by ROC-AUC and recall, because accuracy alone hides the leaving customers a model misses
+- Used SHAP to show which factors drove each prediction
+- The code is not public. The [Retention planner](https://github.com/12gouravss/retention-planner) takes the same question further on public data
+
+**AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
+- Finished seven 30-day tracks with certificates: Python, data analytics, machine learning, deep learning, artificial intelligence, generative AI and brain-computer interfaces
+- I used the generative AI and EEG topics in my own project, [VierAugen](https://github.com/12gouravss/vieraugen)
+
 #### Tools I have used in these projects
 
 **AI and ML:** LangGraph, MCP, PyTorch, Transformers, SAM 2.1, SigLIP, OWLv2, U-Net, LSTM, scikit-learn, LightGBM, Optuna, uplift modelling, MLflow, Ollama, Qwen, bge-m3, LanceDB  
