@@ -1,8 +1,8 @@
 ### Gourav Sathegala Somanna
 
-AI engineer working on LLM agents, retrieval-augmented generation and computer vision, on a solid base of cloud data engineering. MSc Applied Data Science and AI at SRH University Heidelberg (3rd semester), based in Mannheim.
+Hi, I'm Gourav. I'm in the 3rd semester of my MSc in Applied Data Science and AI at SRH University Heidelberg, and I live in Mannheim. I build LLM agents, retrieval-augmented generation (RAG) and computer vision projects, and the cloud data pipelines behind them.
 
-**Open to a Werkstudent role, an internship or a master's thesis in AI, data science or data engineering.**
+**I'm looking for an internship, a master's thesis in a company or a Werkstudent role in AI, data science or data engineering.**
 
 [Portfolio](https://12gouravss.github.io) · [LinkedIn](https://www.linkedin.com/in/gourav-sathegala-somanna) · [Hugging Face](https://huggingface.co/Gouravss) · [Email](mailto:gouravgoutham23@gmail.com)
 
@@ -12,28 +12,28 @@ AI engineer working on LLM agents, retrieval-augmented generation and computer v
 
 | Project | What it does | Result |
 |---|---|---|
-| [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Safe approvals for AI agents: checks the action, compares free text with every company rule, and notices when the human reviewer is no longer paying attention | Finds e-invoices where the PDF and the hidden data differ (189 of 189 manipulated samples); EEG tiredness model at 79% on unseen people, after a first test with only four people gave 76% |
-| [**Retention planner**](https://github.com/12gouravss/retention-planner) · [live](https://gourav-retention-planner.streamlit.app/) | Finds out who may leave, who is worth an offer and whose decision an offer can change. A person approves each offer. Also shows three stable customer groups (K-means) | On a real email test, uplift brought 7.3 extra visits per 100 emails, choosing by risk 4.5. A safe test check cuts false alarms from 32% to 2% |
+| [**VierAugen**](https://github.com/12gouravss/vieraugen) · [live](https://vieraugen-a8cbeddk3ovbhqurz7t9aq.streamlit.app/) · in progress | Before an AI agent does something risky, a person approves it. The app checks the action, compares the text with every company rule and notices when the reviewer is tired | Found all 189 manipulated e-invoices, where the PDF and the hidden data differ. My EEG model for tiredness gets 79% on people it has never seen. The first test gave 76%, but with only four people |
+| [**Retention planner**](https://github.com/12gouravss/retention-planner) · [live](https://gourav-retention-planner.streamlit.app/) | Shows which customers may leave, who is worth an offer and who would stay because of it. A person approves each offer. I also found three stable customer groups (K-means) | 7.3 extra visits per 100 emails with my uplift model on a real email test, 4.5 when choosing by risk. False alarms in A/B tests went from 32% to 2% |
 | [**Power ledger**](https://github.com/12gouravss/power-ledger) · [live](https://gourav-power-ledger.streamlit.app/) | Daily dbt pipeline for German electricity data that keeps every version of every number and publishes only what passes its tests. Runs on DuckDB and on Databricks. Forecasts the power price with LightGBM, XGBoost and a linear model, and checks every day whether the plan was right | Tests noticed 78 of 84 deliveries I damaged on purpose, standard tests 12. On 728 unseen days my price forecast reached 96% of the possible saving, a simple calendar timer 91%, running at night 12% |
-| [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Batch and streaming data platform: PySpark, Pub/Sub, Cloud Run, BigQuery star schema, live dashboard. Apache Airflow runs the batch path with checks before the fact table. Described in Terraform, with automatic tests | 90% of failures found in 10% of cycles; live and batch data share one table without overwriting each other |
-| [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | In my own timed study on 63 images: actions per object from 30.3 to 4.7, time from 81 to 44 seconds. Missed objects rose from 4 to 12, so I added a check for them |
+| [**Predictive maintenance platform on GCP**](https://github.com/12gouravss/gcp-predictive-maintenance-platform) · [live](https://gcp-predictive-maintenance-platform-8njlzcvaaohugblz6jsgfp.streamlit.app/) | Machine data comes in as files and as a live stream (PySpark, Pub/Sub, Cloud Run), goes into a BigQuery star schema and is shown on a dashboard. Later I added Apache Airflow for the batch path, Terraform and automatic tests | If you check 10% of the cycles, you find 90% of the failures. Live and batch data share one table and don't overwrite each other |
+| [**LabelLoop**](https://github.com/12gouravss/labelloop) | AI-assisted image annotation with SAM 2.1, SigLIP and OWLv2, for any image domain | I timed myself on 63 images: 30.3 actions and 81 seconds per object by hand, 4.7 actions and 44 seconds with the tool. I also missed more objects (12, before 4), so I added a check for them |
 | [**Land cover from Sentinel-1 radar**](https://github.com/12gouravss/lulc-sentinel1) · [model](https://huggingface.co/Gouravss/lulc-sentinel1) | U-Net and LSTM that map land cover from radar alone, through clouds and at night | Accuracy on unseen regions from 0.818 with one month of images to 0.850 with a full year |
-| [**BMW strategic intelligence agent**](https://github.com/12gouravss/bmw-strategic-intelligence) · [live](https://gouravss-bmw-strategic-intelligence.hf.space/) | Agentic RAG on local open-source LLMs, as a team of agents built with LangGraph. It judges its own confidence, searches again and argues against its own conclusions | Right article in the first five results for 91% of my test questions, keyword search 61%. A longer chain with a reranker was no better, so I kept the simple one. A small model fine-tuned with LoRA reads the tone of news: F1 0.85, word list 0.42. Built from 1,826 collected articles, the live demo shows a smaller saved set |
-| [**Responsible security testing agent**](https://github.com/12gouravss/responsible-offensive-testing-agent) | Autonomous, sandbox-only vulnerability tester with an explainable classifier | ~99% of attacks told apart from normal input; 23 tests, one for a weak point I found in its own address check |
+| [**BMW strategic intelligence agent**](https://github.com/12gouravss/bmw-strategic-intelligence) · [live](https://gouravss-bmw-strategic-intelligence.hf.space/) | Reads news about BMW and suggests what the CEO should do next. Agentic RAG on local open-source LLMs, with a team of agents in LangGraph. When it is not sure, it searches again | A right article in the first five results for 91% of my test questions, keyword search 61%. A longer chain with a reranker was no better, so I kept the simple one. I also fine-tuned a small model with LoRA to read the tone of news (F1 0.85, word list 0.42). I collected 1,826 articles, the live demo shows a smaller saved set |
+| [**Responsible security testing agent**](https://github.com/12gouravss/responsible-offensive-testing-agent) | Tests a web app for five common attacks, only in its own sandbox, and explains what it found | About 99% accuracy in telling attacks from normal input. 23 tests, one of them for a weak point I found in its address check |
 
 #### Experience
 
 **Machine Learning Intern, Anurva Advanced Techserve Pvt. Ltd., Mysore, India** · Feb 2024 – May 2024  
 Python, CatBoost, LightGBM, SHAP
-- Worked on customer churn prediction: which customers are likely to leave, and why
-- Cleaned and explored confidential company data in Python and built new features from it
-- Trained and tuned CatBoost and LightGBM and compared them with cross-validation
-- Handled the imbalanced data and chose ROC-AUC and recall, because accuracy alone hides the leaving customers a model misses
-- Used SHAP to show which factors drove each prediction
+- I worked on customer churn prediction, so finding out which customers are likely to leave, and why
+- I cleaned and explored the company's data in Python and built new features from it (the data is confidential)
+- I trained and tuned CatBoost and LightGBM and compared them with cross-validation
+- The data was imbalanced, so I used ROC-AUC and recall. Accuracy can look good even when a model misses many of the customers who leave
+- With SHAP I showed which factors were behind each prediction
 
 **AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
-- Finished seven 30-day tracks with certificates: Python, data analytics, machine learning, deep learning, artificial intelligence, generative AI and brain-computer interfaces
-- Used these skills in my own project, [VierAugen](https://github.com/12gouravss/vieraugen)
+- I finished seven 30-day tracks with certificates: Python, data analytics, machine learning, deep learning, artificial intelligence, generative AI and brain-computer interfaces
+- I used what I learned in my own project, [VierAugen](https://github.com/12gouravss/vieraugen)
 
 #### Tools I have used in these projects
 
