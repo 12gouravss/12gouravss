@@ -24,12 +24,12 @@ Hi, I'm Gourav. I'm in the 3rd semester of my MSc in Applied Data Science and AI
 #### Experience
 
 **Machine Learning Intern, Anurva Advanced Techserve Pvt. Ltd., Mysore, India** · Feb 2024 – May 2024  
-Python, CatBoost, LightGBM, SHAP
+SQL, Python, CatBoost, LightGBM, SHAP
 - I worked on customer churn prediction, so finding out which customers are likely to leave, and why
-- I cleaned and explored the company's data in Python and built new features from it (the data is confidential)
+- I cleaned and explored the company's data with SQL and Python and built new features from it (the data is confidential)
 - I trained and tuned CatBoost and LightGBM and compared them with cross-validation
 - The data was imbalanced, so I used ROC-AUC and recall. Accuracy can look good even when a model misses many of the customers who leave
-- With SHAP I showed which factors were behind each prediction
+- With SHAP I showed which factors were behind each prediction, and I presented my results
 
 **AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
 - I finished 30-day tracks with certificates in Python, data analytics, machine learning, deep learning, artificial intelligence and generative AI, and a masterclass on brain-computer interfaces
