@@ -33,7 +33,7 @@ Python, CatBoost, LightGBM, SHAP
 
 **AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
 - I finished 30-day tracks with certificates in Python, data analytics, machine learning, deep learning, artificial intelligence and generative AI, and a masterclass on brain-computer interfaces
-- I used what I learned in my own project, [VierAugen](https://github.com/12gouravss/vieraugen)
+- My project there: [VierAugen](https://github.com/12gouravss/vieraugen), an approval system for AI agents. I am still adding to it
 
 #### Tools I have used in these projects
 
