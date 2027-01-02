@@ -30,6 +30,7 @@ SQL, Python, CatBoost, LightGBM, SHAP
 - I trained and tuned CatBoost and LightGBM and compared them with cross-validation
 - The data was imbalanced, so I used ROC-AUC and recall. Accuracy can look good even when a model misses many of the customers who leave
 - With SHAP I showed which factors were behind each prediction, and I presented my results
+- Later I built the churn idea again as my own project with public data: [Retention planner](https://github.com/12gouravss/retention-planner)
 
 **AI Internship Programme (online), Pantech Solutions** · May 2026 – Dec 2026
 - I finished 30-day tracks with certificates in Python, data analytics, machine learning, deep learning, artificial intelligence and generative AI, and a masterclass on brain-computer interfaces
